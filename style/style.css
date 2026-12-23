@@ -363,3 +363,84 @@ header {
 .live-demo:hover{
   color: #829e30;;
 }
+
+
+/* =========================
+   Education
+========================= */
+
+.education-card {
+    background: var(--card);
+    padding: 28px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.education-card p {
+    color: var(--secondary);
+}
+
+/* =========================
+   Contact
+========================= */
+
+#contact a {
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    padding: 30px 8%;
+    text-align: center;
+    color: var(--secondary);
+    border-top: 1px solid #dedbd3;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 250px;
+        height: 300px;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+        .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image img{
+        height: 240px;
+        object-fit: cover;
+    }
+}
